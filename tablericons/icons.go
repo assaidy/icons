@@ -2984,6 +2984,12 @@ func BedOff(params ...icons.Params) string {
 	return icons.ApplyParams(_BedOff, params...)
 }
 
+//go:embed bed-pin.svg
+var _BedPin string
+func BedPin(params ...icons.Params) string {
+	return icons.ApplyParams(_BedPin, params...)
+}
+
 //go:embed beer.svg
 var _Beer string
 func Beer(params ...icons.Params) string {
@@ -3186,6 +3192,12 @@ func Bike(params ...icons.Params) string {
 var _BikeOff string
 func BikeOff(params ...icons.Params) string {
 	return icons.ApplyParams(_BikeOff, params...)
+}
+
+//go:embed bike-pin.svg
+var _BikePin string
+func BikePin(params ...icons.Params) string {
+	return icons.ApplyParams(_BikePin, params...)
 }
 
 //go:embed binary.svg
@@ -6332,6 +6344,12 @@ func BriefcaseOff(params ...icons.Params) string {
 	return icons.ApplyParams(_BriefcaseOff, params...)
 }
 
+//go:embed briefcase-pin.svg
+var _BriefcasePin string
+func BriefcasePin(params ...icons.Params) string {
+	return icons.ApplyParams(_BriefcasePin, params...)
+}
+
 //go:embed brightness.svg
 var _Brightness string
 func Brightness(params ...icons.Params) string {
@@ -6692,6 +6710,12 @@ func BuildingHospital(params ...icons.Params) string {
 	return icons.ApplyParams(_BuildingHospital, params...)
 }
 
+//go:embed building-hospital-pin.svg
+var _BuildingHospitalPin string
+func BuildingHospitalPin(params ...icons.Params) string {
+	return icons.ApplyParams(_BuildingHospitalPin, params...)
+}
+
 //go:embed building-lighthouse.svg
 var _BuildingLighthouse string
 func BuildingLighthouse(params ...icons.Params) string {
@@ -6788,6 +6812,12 @@ func BuildingStore(params ...icons.Params) string {
 	return icons.ApplyParams(_BuildingStore, params...)
 }
 
+//go:embed building-store-pin.svg
+var _BuildingStorePin string
+func BuildingStorePin(params ...icons.Params) string {
+	return icons.ApplyParams(_BuildingStorePin, params...)
+}
+
 //go:embed building-tunnel.svg
 var _BuildingTunnel string
 func BuildingTunnel(params ...icons.Params) string {
@@ -6858,6 +6888,12 @@ func Bus(params ...icons.Params) string {
 var _BusOff string
 func BusOff(params ...icons.Params) string {
 	return icons.ApplyParams(_BusOff, params...)
+}
+
+//go:embed bus-pin.svg
+var _BusPin string
+func BusPin(params ...icons.Params) string {
+	return icons.ApplyParams(_BusPin, params...)
 }
 
 //go:embed bus-stop.svg
@@ -7488,6 +7524,12 @@ func CarOff(params ...icons.Params) string {
 var _CarOffRoad string
 func CarOffRoad(params ...icons.Params) string {
 	return icons.ApplyParams(_CarOffRoad, params...)
+}
+
+//go:embed car-pin.svg
+var _CarPin string
+func CarPin(params ...icons.Params) string {
+	return icons.ApplyParams(_CarPin, params...)
 }
 
 //go:embed car-suspension.svg
@@ -10290,6 +10332,12 @@ func Coffee(params ...icons.Params) string {
 var _CoffeeOff string
 func CoffeeOff(params ...icons.Params) string {
 	return icons.ApplyParams(_CoffeeOff, params...)
+}
+
+//go:embed coffee-pin.svg
+var _CoffeePin string
+func CoffeePin(params ...icons.Params) string {
+	return icons.ApplyParams(_CoffeePin, params...)
 }
 
 //go:embed coffin.svg
@@ -16148,6 +16196,12 @@ func GasStationOff(params ...icons.Params) string {
 	return icons.ApplyParams(_GasStationOff, params...)
 }
 
+//go:embed gas-station-pin.svg
+var _GasStationPin string
+func GasStationPin(params ...icons.Params) string {
+	return icons.ApplyParams(_GasStationPin, params...)
+}
+
 //go:embed gauge.svg
 var _Gauge string
 func Gauge(params ...icons.Params) string {
@@ -17700,6 +17754,12 @@ func HomeMove(params ...icons.Params) string {
 var _HomeOff string
 func HomeOff(params ...icons.Params) string {
 	return icons.ApplyParams(_HomeOff, params...)
+}
+
+//go:embed home-pin.svg
+var _HomePin string
+func HomePin(params ...icons.Params) string {
+	return icons.ApplyParams(_HomePin, params...)
 }
 
 //go:embed home-plus.svg
@@ -23660,6 +23720,12 @@ func PackageOff(params ...icons.Params) string {
 	return icons.ApplyParams(_PackageOff, params...)
 }
 
+//go:embed package-pin.svg
+var _PackagePin string
+func PackagePin(params ...icons.Params) string {
+	return icons.ApplyParams(_PackagePin, params...)
+}
+
 //go:embed packages.svg
 var _Packages string
 func Packages(params ...icons.Params) string {
@@ -23790,6 +23856,12 @@ func ParkingMeter(params ...icons.Params) string {
 var _ParkingOff string
 func ParkingOff(params ...icons.Params) string {
 	return icons.ApplyParams(_ParkingOff, params...)
+}
+
+//go:embed parking-pin.svg
+var _ParkingPin string
+func ParkingPin(params ...icons.Params) string {
+	return icons.ApplyParams(_ParkingPin, params...)
 }
 
 //go:embed password.svg
@@ -24314,6 +24386,12 @@ func PhonePause(params ...icons.Params) string {
 	return icons.ApplyParams(_PhonePause, params...)
 }
 
+//go:embed phone-pin.svg
+var _PhonePin string
+func PhonePin(params ...icons.Params) string {
+	return icons.ApplyParams(_PhonePin, params...)
+}
+
 //go:embed phone-plus.svg
 var _PhonePlus string
 func PhonePlus(params ...icons.Params) string {
@@ -24774,6 +24852,12 @@ func PlaneInflight(params ...icons.Params) string {
 var _PlaneOff string
 func PlaneOff(params ...icons.Params) string {
 	return icons.ApplyParams(_PlaneOff, params...)
+}
+
+//go:embed plane-pin.svg
+var _PlanePin string
+func PlanePin(params ...icons.Params) string {
+	return icons.ApplyParams(_PlanePin, params...)
 }
 
 //go:embed plane-tilt.svg
@@ -26754,6 +26838,12 @@ func SchoolBell(params ...icons.Params) string {
 var _SchoolOff string
 func SchoolOff(params ...icons.Params) string {
 	return icons.ApplyParams(_SchoolOff, params...)
+}
+
+//go:embed school-pin.svg
+var _SchoolPin string
+func SchoolPin(params ...icons.Params) string {
+	return icons.ApplyParams(_SchoolPin, params...)
 }
 
 //go:embed scissors.svg
@@ -30218,6 +30308,12 @@ func TentOff(params ...icons.Params) string {
 	return icons.ApplyParams(_TentOff, params...)
 }
 
+//go:embed tent-pin.svg
+var _TentPin string
+func TentPin(params ...icons.Params) string {
+	return icons.ApplyParams(_TentPin, params...)
+}
+
 //go:embed terminal.svg
 var _Terminal string
 func Terminal(params ...icons.Params) string {
@@ -30684,6 +30780,12 @@ func ToolsKitchen2(params ...icons.Params) string {
 var _ToolsKitchen2Off string
 func ToolsKitchen2Off(params ...icons.Params) string {
 	return icons.ApplyParams(_ToolsKitchen2Off, params...)
+}
+
+//go:embed tools-kitchen-2-pin.svg
+var _ToolsKitchen2Pin string
+func ToolsKitchen2Pin(params ...icons.Params) string {
+	return icons.ApplyParams(_ToolsKitchen2Pin, params...)
 }
 
 //go:embed tools-kitchen-3.svg
@@ -31182,6 +31284,12 @@ func Truck(params ...icons.Params) string {
 var _TruckDelivery string
 func TruckDelivery(params ...icons.Params) string {
 	return icons.ApplyParams(_TruckDelivery, params...)
+}
+
+//go:embed truck-delivery-pin.svg
+var _TruckDeliveryPin string
+func TruckDeliveryPin(params ...icons.Params) string {
+	return icons.ApplyParams(_TruckDeliveryPin, params...)
 }
 
 //go:embed truck-loading.svg

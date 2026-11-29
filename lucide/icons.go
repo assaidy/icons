@@ -314,6 +314,30 @@ func AppWindowMac(params ...icons.Params) string {
 	return icons.ApplyParams(_AppWindowMac, params...)
 }
 
+//go:embed app-window-mac-minus.svg
+var _AppWindowMacMinus string
+func AppWindowMacMinus(params ...icons.Params) string {
+	return icons.ApplyParams(_AppWindowMacMinus, params...)
+}
+
+//go:embed app-window-mac-plus.svg
+var _AppWindowMacPlus string
+func AppWindowMacPlus(params ...icons.Params) string {
+	return icons.ApplyParams(_AppWindowMacPlus, params...)
+}
+
+//go:embed app-window-minus.svg
+var _AppWindowMinus string
+func AppWindowMinus(params ...icons.Params) string {
+	return icons.ApplyParams(_AppWindowMinus, params...)
+}
+
+//go:embed app-window-plus.svg
+var _AppWindowPlus string
+func AppWindowPlus(params ...icons.Params) string {
+	return icons.ApplyParams(_AppWindowPlus, params...)
+}
+
 //go:embed apple.svg
 var _Apple string
 func Apple(params ...icons.Params) string {
@@ -942,6 +966,12 @@ func BagHand(params ...icons.Params) string {
 var _BaggageClaim string
 func BaggageClaim(params ...icons.Params) string {
 	return icons.ApplyParams(_BaggageClaim, params...)
+}
+
+//go:embed balcony.svg
+var _Balcony string
+func Balcony(params ...icons.Params) string {
+	return icons.ApplyParams(_Balcony, params...)
 }
 
 //go:embed ball-wave.svg
@@ -1814,6 +1844,12 @@ func BoxesLinked(params ...icons.Params) string {
 	return icons.ApplyParams(_BoxesLinked, params...)
 }
 
+//go:embed boxing-glove.svg
+var _BoxingGlove string
+func BoxingGlove(params ...icons.Params) string {
+	return icons.ApplyParams(_BoxingGlove, params...)
+}
+
 //go:embed bra-sports.svg
 var _BraSports string
 func BraSports(params ...icons.Params) string {
@@ -1824,6 +1860,12 @@ func BraSports(params ...icons.Params) string {
 var _Braces string
 func Braces(params ...icons.Params) string {
 	return icons.ApplyParams(_Braces, params...)
+}
+
+//go:embed braces-sigma.svg
+var _BracesSigma string
+func BracesSigma(params ...icons.Params) string {
+	return icons.ApplyParams(_BracesSigma, params...)
 }
 
 //go:embed brackets.svg
@@ -1998,12 +2040,6 @@ func BuildingComplexPlus(params ...icons.Params) string {
 var _BullHead string
 func BullHead(params ...icons.Params) string {
 	return icons.ApplyParams(_BullHead, params...)
-}
-
-//go:embed burger.svg
-var _Burger string
-func Burger(params ...icons.Params) string {
-	return icons.ApplyParams(_Burger, params...)
 }
 
 //go:embed bus.svg
@@ -2376,12 +2412,6 @@ func CarTaxiFront(params ...icons.Params) string {
 var _Caravan string
 func Caravan(params ...icons.Params) string {
 	return icons.ApplyParams(_Caravan, params...)
-}
-
-//go:embed card-credit.svg
-var _CardCredit string
-func CardCredit(params ...icons.Params) string {
-	return icons.ApplyParams(_CardCredit, params...)
 }
 
 //go:embed card-sd.svg
@@ -2894,6 +2924,12 @@ func ChevronsDownUp(params ...icons.Params) string {
 	return icons.ApplyParams(_ChevronsDownUp, params...)
 }
 
+//go:embed chevrons-down-up-offset.svg
+var _ChevronsDownUpOffset string
+func ChevronsDownUpOffset(params ...icons.Params) string {
+	return icons.ApplyParams(_ChevronsDownUpOffset, params...)
+}
+
 //go:embed chevrons-from-axis-dashed-horizontal.svg
 var _ChevronsFromAxisDashedHorizontal string
 func ChevronsFromAxisDashedHorizontal(params ...icons.Params) string {
@@ -2946,6 +2982,12 @@ func ChevronsRight(params ...icons.Params) string {
 var _ChevronsRightLeft string
 func ChevronsRightLeft(params ...icons.Params) string {
 	return icons.ApplyParams(_ChevronsRightLeft, params...)
+}
+
+//go:embed chevrons-right-left-offset.svg
+var _ChevronsRightLeftOffset string
+func ChevronsRightLeftOffset(params ...icons.Params) string {
+	return icons.ApplyParams(_ChevronsRightLeftOffset, params...)
 }
 
 //go:embed chevrons-to-axis-dashed-horizontal.svg
@@ -3482,6 +3524,12 @@ func CircleSmall(params ...icons.Params) string {
 	return icons.ApplyParams(_CircleSmall, params...)
 }
 
+//go:embed circle-speed-lines.svg
+var _CircleSpeedLines string
+func CircleSpeedLines(params ...icons.Params) string {
+	return icons.ApplyParams(_CircleSpeedLines, params...)
+}
+
 //go:embed circle-star.svg
 var _CircleStar string
 func CircleStar(params ...icons.Params) string {
@@ -3978,6 +4026,18 @@ func CoinsStack(params ...icons.Params) string {
 var _Columns2 string
 func Columns2(params ...icons.Params) string {
 	return icons.ApplyParams(_Columns2, params...)
+}
+
+//go:embed columns-2-plus-left.svg
+var _Columns2PlusLeft string
+func Columns2PlusLeft(params ...icons.Params) string {
+	return icons.ApplyParams(_Columns2PlusLeft, params...)
+}
+
+//go:embed columns-2-plus-right.svg
+var _Columns2PlusRight string
+func Columns2PlusRight(params ...icons.Params) string {
+	return icons.ApplyParams(_Columns2PlusRight, params...)
 }
 
 //go:embed columns-3.svg
@@ -4494,6 +4554,12 @@ func CurvatureUneven(params ...icons.Params) string {
 var _Cylinder string
 func Cylinder(params ...icons.Params) string {
 	return icons.ApplyParams(_Cylinder, params...)
+}
+
+//go:embed daffodil.svg
+var _Daffodil string
+func Daffodil(params ...icons.Params) string {
+	return icons.ApplyParams(_Daffodil, params...)
 }
 
 //go:embed dam.svg
@@ -5058,6 +5124,12 @@ func Elephant(params ...icons.Params) string {
 var _ElephantFace string
 func ElephantFace(params ...icons.Params) string {
 	return icons.ApplyParams(_ElephantFace, params...)
+}
+
+//go:embed elevator.svg
+var _Elevator string
+func Elevator(params ...icons.Params) string {
+	return icons.ApplyParams(_Elevator, params...)
 }
 
 //go:embed ellipse.svg
@@ -5654,6 +5726,12 @@ func FileText(params ...icons.Params) string {
 	return icons.ApplyParams(_FileText, params...)
 }
 
+//go:embed file-text-sparkles.svg
+var _FileTextSparkles string
+func FileTextSparkles(params ...icons.Params) string {
+	return icons.ApplyParams(_FileTextSparkles, params...)
+}
+
 //go:embed file-type.svg
 var _FileType string
 func FileType(params ...icons.Params) string {
@@ -6140,12 +6218,6 @@ func Folders(params ...icons.Params) string {
 	return icons.ApplyParams(_Folders, params...)
 }
 
-//go:embed football.svg
-var _Football string
-func Football(params ...icons.Params) string {
-	return icons.ApplyParams(_Football, params...)
-}
-
 //go:embed football-goal.svg
 var _FootballGoal string
 func FootballGoal(params ...icons.Params) string {
@@ -6530,6 +6602,12 @@ func GlobeCheck(params ...icons.Params) string {
 	return icons.ApplyParams(_GlobeCheck, params...)
 }
 
+//go:embed globe-clock.svg
+var _GlobeClock string
+func GlobeClock(params ...icons.Params) string {
+	return icons.ApplyParams(_GlobeClock, params...)
+}
+
 //go:embed globe-code.svg
 var _GlobeCode string
 func GlobeCode(params ...icons.Params) string {
@@ -6624,6 +6702,12 @@ func Grape(params ...icons.Params) string {
 var _GraphHub string
 func GraphHub(params ...icons.Params) string {
 	return icons.ApplyParams(_GraphHub, params...)
+}
+
+//go:embed graph-path.svg
+var _GraphPath string
+func GraphPath(params ...icons.Params) string {
+	return icons.ApplyParams(_GraphPath, params...)
 }
 
 //go:embed graph-ring.svg
@@ -7118,6 +7202,12 @@ func HockeyStick(params ...icons.Params) string {
 	return icons.ApplyParams(_HockeyStick, params...)
 }
 
+//go:embed hole.svg
+var _Hole string
+func Hole(params ...icons.Params) string {
+	return icons.ApplyParams(_Hole, params...)
+}
+
 //go:embed hop.svg
 var _Hop string
 func Hop(params ...icons.Params) string {
@@ -7464,6 +7554,12 @@ func ImagePlay(params ...icons.Params) string {
 var _ImagePlus string
 func ImagePlus(params ...icons.Params) string {
 	return icons.ApplyParams(_ImagePlus, params...)
+}
+
+//go:embed image-sparkles.svg
+var _ImageSparkles string
+func ImageSparkles(params ...icons.Params) string {
+	return icons.ApplyParams(_ImageSparkles, params...)
 }
 
 //go:embed image-up.svg
@@ -8450,6 +8546,12 @@ func ListX(params ...icons.Params) string {
 	return icons.ApplyParams(_ListX, params...)
 }
 
+//go:embed list-x-corner.svg
+var _ListXCorner string
+func ListXCorner(params ...icons.Params) string {
+	return icons.ApplyParams(_ListXCorner, params...)
+}
+
 //go:embed lit.svg
 var _Lit string
 func Lit(params ...icons.Params) string {
@@ -8742,6 +8844,12 @@ func MailQuestionMark(params ...icons.Params) string {
 var _MailSearch string
 func MailSearch(params ...icons.Params) string {
 	return icons.ApplyParams(_MailSearch, params...)
+}
+
+//go:embed mail-send.svg
+var _MailSend string
+func MailSend(params ...icons.Params) string {
+	return icons.ApplyParams(_MailSend, params...)
 }
 
 //go:embed mail-x.svg
@@ -9938,12 +10046,6 @@ func PacMan(params ...icons.Params) string {
 	return icons.ApplyParams(_PacMan, params...)
 }
 
-//go:embed pac-man-ghost.svg
-var _PacManGhost string
-func PacManGhost(params ...icons.Params) string {
-	return icons.ApplyParams(_PacManGhost, params...)
-}
-
 //go:embed package.svg
 var _Package string
 func Package(params ...icons.Params) string {
@@ -9954,6 +10056,12 @@ func Package(params ...icons.Params) string {
 var _Package2 string
 func Package2(params ...icons.Params) string {
 	return icons.ApplyParams(_Package2, params...)
+}
+
+//go:embed package-arrow-bend-up-left.svg
+var _PackageArrowBendUpLeft string
+func PackageArrowBendUpLeft(params ...icons.Params) string {
+	return icons.ApplyParams(_PackageArrowBendUpLeft, params...)
 }
 
 //go:embed package-check.svg
@@ -10610,6 +10718,12 @@ func PlaneLanding(params ...icons.Params) string {
 	return icons.ApplyParams(_PlaneLanding, params...)
 }
 
+//go:embed plane-off.svg
+var _PlaneOff string
+func PlaneOff(params ...icons.Params) string {
+	return icons.ApplyParams(_PlaneOff, params...)
+}
+
 //go:embed plane-takeoff.svg
 var _PlaneTakeoff string
 func PlaneTakeoff(params ...icons.Params) string {
@@ -11042,10 +11156,16 @@ func RectangleHorizontal(params ...icons.Params) string {
 	return icons.ApplyParams(_RectangleHorizontal, params...)
 }
 
-//go:embed rectangle-landscape-play.svg
-var _RectangleLandscapePlay string
-func RectangleLandscapePlay(params ...icons.Params) string {
-	return icons.ApplyParams(_RectangleLandscapePlay, params...)
+//go:embed rectangle-horizontal-play.svg
+var _RectangleHorizontalPlay string
+func RectangleHorizontalPlay(params ...icons.Params) string {
+	return icons.ApplyParams(_RectangleHorizontalPlay, params...)
+}
+
+//go:embed rectangle-horizontal-plus.svg
+var _RectangleHorizontalPlus string
+func RectangleHorizontalPlus(params ...icons.Params) string {
+	return icons.ApplyParams(_RectangleHorizontalPlus, params...)
 }
 
 //go:embed rectangle-vertical.svg
@@ -11372,6 +11492,18 @@ func Rows2(params ...icons.Params) string {
 	return icons.ApplyParams(_Rows2, params...)
 }
 
+//go:embed rows-2-plus-bottom.svg
+var _Rows2PlusBottom string
+func Rows2PlusBottom(params ...icons.Params) string {
+	return icons.ApplyParams(_Rows2PlusBottom, params...)
+}
+
+//go:embed rows-2-plus-top.svg
+var _Rows2PlusTop string
+func Rows2PlusTop(params ...icons.Params) string {
+	return icons.ApplyParams(_Rows2PlusTop, params...)
+}
+
 //go:embed rows-3.svg
 var _Rows3 string
 func Rows3(params ...icons.Params) string {
@@ -11676,6 +11808,12 @@ func ScreenShareOff(params ...icons.Params) string {
 var _Screw string
 func Screw(params ...icons.Params) string {
 	return icons.ApplyParams(_Screw, params...)
+}
+
+//go:embed screwdriver.svg
+var _Screwdriver string
+func Screwdriver(params ...icons.Params) string {
+	return icons.ApplyParams(_Screwdriver, params...)
 }
 
 //go:embed scroll.svg
@@ -13184,6 +13322,12 @@ func SquarePlus(params ...icons.Params) string {
 	return icons.ApplyParams(_SquarePlus, params...)
 }
 
+//go:embed square-plus-corner.svg
+var _SquarePlusCorner string
+func SquarePlusCorner(params ...icons.Params) string {
+	return icons.ApplyParams(_SquarePlusCorner, params...)
+}
+
 //go:embed square-power.svg
 var _SquarePower string
 func SquarePower(params ...icons.Params) string {
@@ -13272,6 +13416,60 @@ func SquareTerminal(params ...icons.Params) string {
 var _SquareText string
 func SquareText(params ...icons.Params) string {
 	return icons.ApplyParams(_SquareText, params...)
+}
+
+//go:embed square-text-align-bottom-center.svg
+var _SquareTextAlignBottomCenter string
+func SquareTextAlignBottomCenter(params ...icons.Params) string {
+	return icons.ApplyParams(_SquareTextAlignBottomCenter, params...)
+}
+
+//go:embed square-text-align-bottom-left.svg
+var _SquareTextAlignBottomLeft string
+func SquareTextAlignBottomLeft(params ...icons.Params) string {
+	return icons.ApplyParams(_SquareTextAlignBottomLeft, params...)
+}
+
+//go:embed square-text-align-bottom-right.svg
+var _SquareTextAlignBottomRight string
+func SquareTextAlignBottomRight(params ...icons.Params) string {
+	return icons.ApplyParams(_SquareTextAlignBottomRight, params...)
+}
+
+//go:embed square-text-align-middle-center.svg
+var _SquareTextAlignMiddleCenter string
+func SquareTextAlignMiddleCenter(params ...icons.Params) string {
+	return icons.ApplyParams(_SquareTextAlignMiddleCenter, params...)
+}
+
+//go:embed square-text-align-middle-left.svg
+var _SquareTextAlignMiddleLeft string
+func SquareTextAlignMiddleLeft(params ...icons.Params) string {
+	return icons.ApplyParams(_SquareTextAlignMiddleLeft, params...)
+}
+
+//go:embed square-text-align-middle-right.svg
+var _SquareTextAlignMiddleRight string
+func SquareTextAlignMiddleRight(params ...icons.Params) string {
+	return icons.ApplyParams(_SquareTextAlignMiddleRight, params...)
+}
+
+//go:embed square-text-align-top-center.svg
+var _SquareTextAlignTopCenter string
+func SquareTextAlignTopCenter(params ...icons.Params) string {
+	return icons.ApplyParams(_SquareTextAlignTopCenter, params...)
+}
+
+//go:embed square-text-align-top-left.svg
+var _SquareTextAlignTopLeft string
+func SquareTextAlignTopLeft(params ...icons.Params) string {
+	return icons.ApplyParams(_SquareTextAlignTopLeft, params...)
+}
+
+//go:embed square-text-align-top-right.svg
+var _SquareTextAlignTopRight string
+func SquareTextAlignTopRight(params ...icons.Params) string {
+	return icons.ApplyParams(_SquareTextAlignTopRight, params...)
 }
 
 //go:embed square-user.svg
@@ -14420,6 +14618,12 @@ func TrainFrontTunnel(params ...icons.Params) string {
 	return icons.ApplyParams(_TrainFrontTunnel, params...)
 }
 
+//go:embed train-high-speed.svg
+var _TrainHighSpeed string
+func TrainHighSpeed(params ...icons.Params) string {
+	return icons.ApplyParams(_TrainHighSpeed, params...)
+}
+
 //go:embed train-track.svg
 var _TrainTrack string
 func TrainTrack(params ...icons.Params) string {
@@ -14448,6 +14652,12 @@ func Trap(params ...icons.Params) string {
 var _Trash string
 func Trash(params ...icons.Params) string {
 	return icons.ApplyParams(_Trash, params...)
+}
+
+//go:embed trash-leaf.svg
+var _TrashLeaf string
+func TrashLeaf(params ...icons.Params) string {
+	return icons.ApplyParams(_TrashLeaf, params...)
 }
 
 //go:embed trash-off.svg
