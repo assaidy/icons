@@ -4046,6 +4046,18 @@ func Brain(params ...icons.Params) string {
 	return icons.ApplyParams(_Brain, params...)
 }
 
+//go:embed brain-ai.svg
+var _BrainAi string
+func BrainAi(params ...icons.Params) string {
+	return icons.ApplyParams(_BrainAi, params...)
+}
+
+//go:embed brain-circuit.svg
+var _BrainCircuit string
+func BrainCircuit(params ...icons.Params) string {
+	return icons.ApplyParams(_BrainCircuit, params...)
+}
+
 //go:embed brand-4chan.svg
 var _Brand4chan string
 func Brand4chan(params ...icons.Params) string {
@@ -8228,6 +8240,12 @@ func ChartFunnel(params ...icons.Params) string {
 	return icons.ApplyParams(_ChartFunnel, params...)
 }
 
+//go:embed chart-gantt.svg
+var _ChartGantt string
+func ChartGantt(params ...icons.Params) string {
+	return icons.ApplyParams(_ChartGantt, params...)
+}
+
 //go:embed chart-grid-dots.svg
 var _ChartGridDots string
 func ChartGridDots(params ...icons.Params) string {
@@ -10484,10 +10502,22 @@ func Columns3(params ...icons.Params) string {
 	return icons.ApplyParams(_Columns3, params...)
 }
 
+//go:embed columns-balanced.svg
+var _ColumnsBalanced string
+func ColumnsBalanced(params ...icons.Params) string {
+	return icons.ApplyParams(_ColumnsBalanced, params...)
+}
+
 //go:embed columns-off.svg
 var _ColumnsOff string
 func ColumnsOff(params ...icons.Params) string {
 	return icons.ApplyParams(_ColumnsOff, params...)
+}
+
+//go:embed columns-unbalanced.svg
+var _ColumnsUnbalanced string
+func ColumnsUnbalanced(params ...icons.Params) string {
+	return icons.ApplyParams(_ColumnsUnbalanced, params...)
 }
 
 //go:embed comet.svg
@@ -13586,6 +13616,12 @@ func Dragon(params ...icons.Params) string {
 	return icons.ApplyParams(_Dragon, params...)
 }
 
+//go:embed drawbar-trailer.svg
+var _DrawbarTrailer string
+func DrawbarTrailer(params ...icons.Params) string {
+	return icons.ApplyParams(_DrawbarTrailer, params...)
+}
+
 //go:embed drone.svg
 var _Drone string
 func Drone(params ...icons.Params) string {
@@ -15840,6 +15876,12 @@ func Folder(params ...icons.Params) string {
 var _FolderAi string
 func FolderAi(params ...icons.Params) string {
 	return icons.ApplyParams(_FolderAi, params...)
+}
+
+//go:embed folder-arrow-right.svg
+var _FolderArrowRight string
+func FolderArrowRight(params ...icons.Params) string {
+	return icons.ApplyParams(_FolderArrowRight, params...)
 }
 
 //go:embed folder-bolt.svg
@@ -24488,6 +24530,12 @@ func PhotoCog(params ...icons.Params) string {
 	return icons.ApplyParams(_PhotoCog, params...)
 }
 
+//go:embed photo-compare.svg
+var _PhotoCompare string
+func PhotoCompare(params ...icons.Params) string {
+	return icons.ApplyParams(_PhotoCompare, params...)
+}
+
 //go:embed photo-dollar.svg
 var _PhotoDollar string
 func PhotoDollar(params ...icons.Params) string {
@@ -27026,6 +27074,12 @@ func Selector(params ...icons.Params) string {
 	return icons.ApplyParams(_Selector, params...)
 }
 
+//go:embed semi-trailer.svg
+var _SemiTrailer string
+func SemiTrailer(params ...icons.Params) string {
+	return icons.ApplyParams(_SemiTrailer, params...)
+}
+
 //go:embed send.svg
 var _Send string
 func Send(params ...icons.Params) string {
@@ -28100,6 +28154,12 @@ func SnowflakeOff(params ...icons.Params) string {
 	return icons.ApplyParams(_SnowflakeOff, params...)
 }
 
+//go:embed snowflake-sun.svg
+var _SnowflakeSun string
+func SnowflakeSun(params ...icons.Params) string {
+	return icons.ApplyParams(_SnowflakeSun, params...)
+}
+
 //go:embed snowman.svg
 var _Snowman string
 func Snowman(params ...icons.Params) string {
@@ -28202,6 +28262,12 @@ func SortAscendingNumbers(params ...icons.Params) string {
 	return icons.ApplyParams(_SortAscendingNumbers, params...)
 }
 
+//go:embed sort-ascending-off.svg
+var _SortAscendingOff string
+func SortAscendingOff(params ...icons.Params) string {
+	return icons.ApplyParams(_SortAscendingOff, params...)
+}
+
 //go:embed sort-ascending-shapes.svg
 var _SortAscendingShapes string
 func SortAscendingShapes(params ...icons.Params) string {
@@ -28238,6 +28304,12 @@ func SortDescendingNumbers(params ...icons.Params) string {
 	return icons.ApplyParams(_SortDescendingNumbers, params...)
 }
 
+//go:embed sort-descending-off.svg
+var _SortDescendingOff string
+func SortDescendingOff(params ...icons.Params) string {
+	return icons.ApplyParams(_SortDescendingOff, params...)
+}
+
 //go:embed sort-descending-shapes.svg
 var _SortDescendingShapes string
 func SortDescendingShapes(params ...icons.Params) string {
@@ -28248,6 +28320,12 @@ func SortDescendingShapes(params ...icons.Params) string {
 var _SortDescendingSmallBig string
 func SortDescendingSmallBig(params ...icons.Params) string {
 	return icons.ApplyParams(_SortDescendingSmallBig, params...)
+}
+
+//go:embed sort-off.svg
+var _SortOff string
+func SortOff(params ...icons.Params) string {
+	return icons.ApplyParams(_SortOff, params...)
 }
 
 //go:embed sort-z-a.svg
@@ -30386,6 +30464,12 @@ func TextGrammar(params ...icons.Params) string {
 	return icons.ApplyParams(_TextGrammar, params...)
 }
 
+//go:embed text-height.svg
+var _TextHeight string
+func TextHeight(params ...icons.Params) string {
+	return icons.ApplyParams(_TextHeight, params...)
+}
+
 //go:embed text-increase.svg
 var _TextIncrease string
 func TextIncrease(params ...icons.Params) string {
@@ -30474,6 +30558,12 @@ func TextSize(params ...icons.Params) string {
 var _TextSpellcheck string
 func TextSpellcheck(params ...icons.Params) string {
 	return icons.ApplyParams(_TextSpellcheck, params...)
+}
+
+//go:embed text-width.svg
+var _TextWidth string
+func TextWidth(params ...icons.Params) string {
+	return icons.ApplyParams(_TextWidth, params...)
 }
 
 //go:embed text-wrap.svg
@@ -31776,6 +31866,12 @@ func UsersUp(params ...icons.Params) string {
 var _UsersX string
 func UsersX(params ...icons.Params) string {
 	return icons.ApplyParams(_UsersX, params...)
+}
+
+//go:embed utility-trailer.svg
+var _UtilityTrailer string
+func UtilityTrailer(params ...icons.Params) string {
+	return icons.ApplyParams(_UtilityTrailer, params...)
 }
 
 //go:embed uv-index.svg
