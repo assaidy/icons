@@ -3626,6 +3626,42 @@ func BorderAll(params ...icons.Params) string {
 	return icons.ApplyParams(_BorderAll, params...)
 }
 
+//go:embed border-all-open-bottom.svg
+var _BorderAllOpenBottom string
+func BorderAllOpenBottom(params ...icons.Params) string {
+	return icons.ApplyParams(_BorderAllOpenBottom, params...)
+}
+
+//go:embed border-all-open-left.svg
+var _BorderAllOpenLeft string
+func BorderAllOpenLeft(params ...icons.Params) string {
+	return icons.ApplyParams(_BorderAllOpenLeft, params...)
+}
+
+//go:embed border-all-open-right.svg
+var _BorderAllOpenRight string
+func BorderAllOpenRight(params ...icons.Params) string {
+	return icons.ApplyParams(_BorderAllOpenRight, params...)
+}
+
+//go:embed border-all-open-top.svg
+var _BorderAllOpenTop string
+func BorderAllOpenTop(params ...icons.Params) string {
+	return icons.ApplyParams(_BorderAllOpenTop, params...)
+}
+
+//go:embed border-all-split-horizontal.svg
+var _BorderAllSplitHorizontal string
+func BorderAllSplitHorizontal(params ...icons.Params) string {
+	return icons.ApplyParams(_BorderAllSplitHorizontal, params...)
+}
+
+//go:embed border-all-split-vertical.svg
+var _BorderAllSplitVertical string
+func BorderAllSplitVertical(params ...icons.Params) string {
+	return icons.ApplyParams(_BorderAllSplitVertical, params...)
+}
+
 //go:embed border-bottom.svg
 var _BorderBottom string
 func BorderBottom(params ...icons.Params) string {
@@ -3980,10 +4016,22 @@ func BoxPadding(params ...icons.Params) string {
 	return icons.ApplyParams(_BoxPadding, params...)
 }
 
+//go:embed box-shapes.svg
+var _BoxShapes string
+func BoxShapes(params ...icons.Params) string {
+	return icons.ApplyParams(_BoxShapes, params...)
+}
+
 //go:embed braces.svg
 var _Braces string
 func Braces(params ...icons.Params) string {
 	return icons.ApplyParams(_Braces, params...)
+}
+
+//go:embed braces-if.svg
+var _BracesIf string
+func BracesIf(params ...icons.Params) string {
+	return icons.ApplyParams(_BracesIf, params...)
 }
 
 //go:embed braces-off.svg
@@ -4196,6 +4244,12 @@ func BrandAnsible(params ...icons.Params) string {
 	return icons.ApplyParams(_BrandAnsible, params...)
 }
 
+//go:embed brand-anthropic.svg
+var _BrandAnthropic string
+func BrandAnthropic(params ...icons.Params) string {
+	return icons.ApplyParams(_BrandAnthropic, params...)
+}
+
 //go:embed brand-ao3.svg
 var _BrandAo3 string
 func BrandAo3(params ...icons.Params) string {
@@ -4242,6 +4296,12 @@ func BrandAppstore(params ...icons.Params) string {
 var _BrandArc string
 func BrandArc(params ...icons.Params) string {
 	return icons.ApplyParams(_BrandArc, params...)
+}
+
+//go:embed brand-arch-linux.svg
+var _BrandArchLinux string
+func BrandArchLinux(params ...icons.Params) string {
+	return icons.ApplyParams(_BrandArchLinux, params...)
 }
 
 //go:embed brand-asana.svg
@@ -4308,6 +4368,12 @@ func BrandBandcamp(params ...icons.Params) string {
 var _BrandBandlab string
 func BrandBandlab(params ...icons.Params) string {
 	return icons.ApplyParams(_BrandBandlab, params...)
+}
+
+//go:embed brand-bash.svg
+var _BrandBash string
+func BrandBash(params ...icons.Params) string {
+	return icons.ApplyParams(_BrandBash, params...)
 }
 
 //go:embed brand-beats.svg
@@ -4460,6 +4526,12 @@ func BrandCitymapper(params ...icons.Params) string {
 	return icons.ApplyParams(_BrandCitymapper, params...)
 }
 
+//go:embed brand-claude.svg
+var _BrandClaude string
+func BrandClaude(params ...icons.Params) string {
+	return icons.ApplyParams(_BrandClaude, params...)
+}
+
 //go:embed brand-cloudflare.svg
 var _BrandCloudflare string
 func BrandCloudflare(params ...icons.Params) string {
@@ -4482,6 +4554,12 @@ func BrandCodepen(params ...icons.Params) string {
 var _BrandCodesandbox string
 func BrandCodesandbox(params ...icons.Params) string {
 	return icons.ApplyParams(_BrandCodesandbox, params...)
+}
+
+//go:embed brand-cohere.svg
+var _BrandCohere string
+func BrandCohere(params ...icons.Params) string {
+	return icons.ApplyParams(_BrandCohere, params...)
 }
 
 //go:embed brand-cohost.svg
@@ -4596,6 +4674,12 @@ func BrandDcos(params ...icons.Params) string {
 var _BrandDebian string
 func BrandDebian(params ...icons.Params) string {
 	return icons.ApplyParams(_BrandDebian, params...)
+}
+
+//go:embed brand-deepseek.svg
+var _BrandDeepseek string
+func BrandDeepseek(params ...icons.Params) string {
+	return icons.ApplyParams(_BrandDeepseek, params...)
 }
 
 //go:embed brand-deezer.svg
@@ -4758,6 +4842,12 @@ func BrandEvernote(params ...icons.Params) string {
 var _BrandFacebook string
 func BrandFacebook(params ...icons.Params) string {
 	return icons.ApplyParams(_BrandFacebook, params...)
+}
+
+//go:embed brand-fedora.svg
+var _BrandFedora string
+func BrandFedora(params ...icons.Params) string {
+	return icons.ApplyParams(_BrandFedora, params...)
 }
 
 //go:embed brand-feedly.svg
@@ -4928,6 +5018,12 @@ func BrandGoogleFit(params ...icons.Params) string {
 	return icons.ApplyParams(_BrandGoogleFit, params...)
 }
 
+//go:embed brand-google-gemini.svg
+var _BrandGoogleGemini string
+func BrandGoogleGemini(params ...icons.Params) string {
+	return icons.ApplyParams(_BrandGoogleGemini, params...)
+}
+
 //go:embed brand-google-home.svg
 var _BrandGoogleHome string
 func BrandGoogleHome(params ...icons.Params) string {
@@ -4988,6 +5084,12 @@ func BrandGrindr(params ...icons.Params) string {
 	return icons.ApplyParams(_BrandGrindr, params...)
 }
 
+//go:embed brand-grok.svg
+var _BrandGrok string
+func BrandGrok(params ...icons.Params) string {
+	return icons.ApplyParams(_BrandGrok, params...)
+}
+
 //go:embed brand-guardian.svg
 var _BrandGuardian string
 func BrandGuardian(params ...icons.Params) string {
@@ -5034,6 +5136,12 @@ func BrandHipchat(params ...icons.Params) string {
 var _BrandHtml5 string
 func BrandHtml5(params ...icons.Params) string {
 	return icons.ApplyParams(_BrandHtml5, params...)
+}
+
+//go:embed brand-hugging-face.svg
+var _BrandHuggingFace string
+func BrandHuggingFace(params ...icons.Params) string {
+	return icons.ApplyParams(_BrandHuggingFace, params...)
 }
 
 //go:embed brand-inertia.svg
@@ -5088,6 +5196,12 @@ func BrandJuejin(params ...icons.Params) string {
 var _BrandKakaoTalk string
 func BrandKakaoTalk(params ...icons.Params) string {
 	return icons.ApplyParams(_BrandKakaoTalk, params...)
+}
+
+//go:embed brand-kali-linux.svg
+var _BrandKaliLinux string
+func BrandKaliLinux(params ...icons.Params) string {
+	return icons.ApplyParams(_BrandKaliLinux, params...)
 }
 
 //go:embed brand-kbin.svg
@@ -5160,6 +5274,18 @@ func BrandLinktree(params ...icons.Params) string {
 var _BrandLinqpad string
 func BrandLinqpad(params ...icons.Params) string {
 	return icons.ApplyParams(_BrandLinqpad, params...)
+}
+
+//go:embed brand-linux.svg
+var _BrandLinux string
+func BrandLinux(params ...icons.Params) string {
+	return icons.ApplyParams(_BrandLinux, params...)
+}
+
+//go:embed brand-linux-mint.svg
+var _BrandLinuxMint string
+func BrandLinuxMint(params ...icons.Params) string {
+	return icons.ApplyParams(_BrandLinuxMint, params...)
 }
 
 //go:embed brand-livewire.svg
@@ -5244,6 +5370,12 @@ func BrandMeta(params ...icons.Params) string {
 var _BrandMetabrainz string
 func BrandMetabrainz(params ...icons.Params) string {
 	return icons.ApplyParams(_BrandMetabrainz, params...)
+}
+
+//go:embed brand-midjourney.svg
+var _BrandMidjourney string
+func BrandMidjourney(params ...icons.Params) string {
+	return icons.ApplyParams(_BrandMidjourney, params...)
 }
 
 //go:embed brand-minecraft.svg
@@ -5340,6 +5472,12 @@ func BrandNextcloud(params ...icons.Params) string {
 var _BrandNextjs string
 func BrandNextjs(params ...icons.Params) string {
 	return icons.ApplyParams(_BrandNextjs, params...)
+}
+
+//go:embed brand-nginx.svg
+var _BrandNginx string
+func BrandNginx(params ...icons.Params) string {
+	return icons.ApplyParams(_BrandNginx, params...)
 }
 
 //go:embed brand-nodejs.svg
@@ -5564,6 +5702,12 @@ func BrandQq(params ...icons.Params) string {
 	return icons.ApplyParams(_BrandQq, params...)
 }
 
+//go:embed brand-qwen.svg
+var _BrandQwen string
+func BrandQwen(params ...icons.Params) string {
+	return icons.ApplyParams(_BrandQwen, params...)
+}
+
 //go:embed brand-radix-ui.svg
 var _BrandRadixUi string
 func BrandRadixUi(params ...icons.Params) string {
@@ -5742,6 +5886,12 @@ func BrandSpeedtest(params ...icons.Params) string {
 var _BrandSpotify string
 func BrandSpotify(params ...icons.Params) string {
 	return icons.ApplyParams(_BrandSpotify, params...)
+}
+
+//go:embed brand-stability-ai.svg
+var _BrandStabilityAi string
+func BrandStabilityAi(params ...icons.Params) string {
+	return icons.ApplyParams(_BrandStabilityAi, params...)
 }
 
 //go:embed brand-stackoverflow.svg
@@ -6708,6 +6858,12 @@ func BuildingFactory2(params ...icons.Params) string {
 var _BuildingFortress string
 func BuildingFortress(params ...icons.Params) string {
 	return icons.ApplyParams(_BuildingFortress, params...)
+}
+
+//go:embed building-garage.svg
+var _BuildingGarage string
+func BuildingGarage(params ...icons.Params) string {
+	return icons.ApplyParams(_BuildingGarage, params...)
 }
 
 //go:embed building-heart.svg
@@ -9512,6 +9668,12 @@ func Circles(params ...icons.Params) string {
 	return icons.ApplyParams(_Circles, params...)
 }
 
+//go:embed circles-dots.svg
+var _CirclesDots string
+func CirclesDots(params ...icons.Params) string {
+	return icons.ApplyParams(_CirclesDots, params...)
+}
+
 //go:embed circles-relation.svg
 var _CirclesRelation string
 func CirclesRelation(params ...icons.Params) string {
@@ -9612,6 +9774,12 @@ func CircuitPushbutton(params ...icons.Params) string {
 var _CircuitResistor string
 func CircuitResistor(params ...icons.Params) string {
 	return icons.ApplyParams(_CircuitResistor, params...)
+}
+
+//go:embed circuit-resistor-iec.svg
+var _CircuitResistorIec string
+func CircuitResistorIec(params ...icons.Params) string {
+	return icons.ApplyParams(_CircuitResistorIec, params...)
 }
 
 //go:embed circuit-switch-closed.svg
@@ -10608,6 +10776,12 @@ func Confucius(params ...icons.Params) string {
 var _CongruentTo string
 func CongruentTo(params ...icons.Params) string {
 	return icons.ApplyParams(_CongruentTo, params...)
+}
+
+//go:embed conjunction.svg
+var _Conjunction string
+func Conjunction(params ...icons.Params) string {
+	return icons.ApplyParams(_Conjunction, params...)
 }
 
 //go:embed connection.svg
@@ -14396,6 +14570,12 @@ func Fall(params ...icons.Params) string {
 	return icons.ApplyParams(_Fall, params...)
 }
 
+//go:embed faucet.svg
+var _Faucet string
+func Faucet(params ...icons.Params) string {
+	return icons.ApplyParams(_Faucet, params...)
+}
+
 //go:embed favicon.svg
 var _Favicon string
 func Favicon(params ...icons.Params) string {
@@ -16256,6 +16436,12 @@ func GaugeOff(params ...icons.Params) string {
 	return icons.ApplyParams(_GaugeOff, params...)
 }
 
+//go:embed gaussian-distribution.svg
+var _GaussianDistribution string
+func GaussianDistribution(params ...icons.Params) string {
+	return icons.ApplyParams(_GaussianDistribution, params...)
+}
+
 //go:embed gavel.svg
 var _Gavel string
 func Gavel(params ...icons.Params) string {
@@ -16422,6 +16608,12 @@ func GiftCard(params ...icons.Params) string {
 var _GiftOff string
 func GiftOff(params ...icons.Params) string {
 	return icons.ApplyParams(_GiftOff, params...)
+}
+
+//go:embed gift-open.svg
+var _GiftOpen string
+func GiftOpen(params ...icons.Params) string {
+	return icons.ApplyParams(_GiftOpen, params...)
 }
 
 //go:embed git-branch.svg
@@ -18482,6 +18674,12 @@ func JumpRope(params ...icons.Params) string {
 	return icons.ApplyParams(_JumpRope, params...)
 }
 
+//go:embed jupiter.svg
+var _Jupiter string
+func Jupiter(params ...icons.Params) string {
+	return icons.ApplyParams(_Jupiter, params...)
+}
+
 //go:embed karate.svg
 var _Karate string
 func Karate(params ...icons.Params) string {
@@ -20162,6 +20360,12 @@ func LuggageOff(params ...icons.Params) string {
 	return icons.ApplyParams(_LuggageOff, params...)
 }
 
+//go:embed lunar-node.svg
+var _LunarNode string
+func LunarNode(params ...icons.Params) string {
+	return icons.ApplyParams(_LunarNode, params...)
+}
+
 //go:embed lungs.svg
 var _Lungs string
 func Lungs(params ...icons.Params) string {
@@ -21192,6 +21396,12 @@ func MenuDeep(params ...icons.Params) string {
 var _MenuOrder string
 func MenuOrder(params ...icons.Params) string {
 	return icons.ApplyParams(_MenuOrder, params...)
+}
+
+//go:embed mercury.svg
+var _Mercury string
+func Mercury(params ...icons.Params) string {
+	return icons.ApplyParams(_Mercury, params...)
 }
 
 //go:embed mesh.svg
@@ -22748,6 +22958,12 @@ func NeedleThread(params ...icons.Params) string {
 	return icons.ApplyParams(_NeedleThread, params...)
 }
 
+//go:embed neptune.svg
+var _Neptune string
+func Neptune(params ...icons.Params) string {
+	return icons.ApplyParams(_Neptune, params...)
+}
+
 //go:embed network.svg
 var _Network string
 func Network(params ...icons.Params) string {
@@ -22902,6 +23118,12 @@ func Number1(params ...icons.Params) string {
 var _Number10 string
 func Number10(params ...icons.Params) string {
 	return icons.ApplyParams(_Number10, params...)
+}
+
+//go:embed number-100-dots.svg
+var _Number100Dots string
+func Number100Dots(params ...icons.Params) string {
+	return icons.ApplyParams(_Number100Dots, params...)
 }
 
 //go:embed number-100-small.svg
@@ -23682,6 +23904,12 @@ func Omega(params ...icons.Params) string {
 var _Opacity string
 func Opacity(params ...icons.Params) string {
 	return icons.ApplyParams(_Opacity, params...)
+}
+
+//go:embed opposition.svg
+var _Opposition string
+func Opposition(params ...icons.Params) string {
+	return icons.ApplyParams(_Opposition, params...)
 }
 
 //go:embed option.svg
@@ -24830,6 +25058,12 @@ func PinInvoke(params ...icons.Params) string {
 	return icons.ApplyParams(_PinInvoke, params...)
 }
 
+//go:embed pin-off.svg
+var _PinOff string
+func PinOff(params ...icons.Params) string {
+	return icons.ApplyParams(_PinOff, params...)
+}
+
 //go:embed ping-pong.svg
 var _PingPong string
 func PingPong(params ...icons.Params) string {
@@ -25242,6 +25476,12 @@ func PlusEqual(params ...icons.Params) string {
 var _PlusMinus string
 func PlusMinus(params ...icons.Params) string {
 	return icons.ApplyParams(_PlusMinus, params...)
+}
+
+//go:embed pluto.svg
+var _Pluto string
+func Pluto(params ...icons.Params) string {
+	return icons.ApplyParams(_Pluto, params...)
 }
 
 //go:embed png.svg
@@ -26354,6 +26594,12 @@ func RobotOff(params ...icons.Params) string {
 	return icons.ApplyParams(_RobotOff, params...)
 }
 
+//go:embed robot-user.svg
+var _RobotUser string
+func RobotUser(params ...icons.Params) string {
+	return icons.ApplyParams(_RobotUser, params...)
+}
+
 //go:embed rocket.svg
 var _Rocket string
 func Rocket(params ...icons.Params) string {
@@ -26528,6 +26774,12 @@ func RotateDot(params ...icons.Params) string {
 	return icons.ApplyParams(_RotateDot, params...)
 }
 
+//go:embed rotate-key.svg
+var _RotateKey string
+func RotateKey(params ...icons.Params) string {
+	return icons.ApplyParams(_RotateKey, params...)
+}
+
 //go:embed rotate-rectangle.svg
 var _RotateRectangle string
 func RotateRectangle(params ...icons.Params) string {
@@ -26586,6 +26838,12 @@ func RouteSquare(params ...icons.Params) string {
 var _RouteSquare2 string
 func RouteSquare2(params ...icons.Params) string {
 	return icons.ApplyParams(_RouteSquare2, params...)
+}
+
+//go:embed route-text.svg
+var _RouteText string
+func RouteText(params ...icons.Params) string {
+	return icons.ApplyParams(_RouteText, params...)
 }
 
 //go:embed route-x.svg
@@ -26784,6 +27042,12 @@ func Satellite(params ...icons.Params) string {
 var _SatelliteOff string
 func SatelliteOff(params ...icons.Params) string {
 	return icons.ApplyParams(_SatelliteOff, params...)
+}
+
+//go:embed saturn.svg
+var _Saturn string
+func Saturn(params ...icons.Params) string {
+	return icons.ApplyParams(_Saturn, params...)
 }
 
 //go:embed sausage.svg
@@ -27072,6 +27336,12 @@ func SelectAll(params ...icons.Params) string {
 var _Selector string
 func Selector(params ...icons.Params) string {
 	return icons.ApplyParams(_Selector, params...)
+}
+
+//go:embed self-hosting.svg
+var _SelfHosting string
+func SelfHosting(params ...icons.Params) string {
+	return icons.ApplyParams(_SelfHosting, params...)
 }
 
 //go:embed semi-trailer.svg
@@ -28604,6 +28874,30 @@ func SquareChevronsUp(params ...icons.Params) string {
 	return icons.ApplyParams(_SquareChevronsUp, params...)
 }
 
+//go:embed square-corner-bottom-left.svg
+var _SquareCornerBottomLeft string
+func SquareCornerBottomLeft(params ...icons.Params) string {
+	return icons.ApplyParams(_SquareCornerBottomLeft, params...)
+}
+
+//go:embed square-corner-bottom-right.svg
+var _SquareCornerBottomRight string
+func SquareCornerBottomRight(params ...icons.Params) string {
+	return icons.ApplyParams(_SquareCornerBottomRight, params...)
+}
+
+//go:embed square-corner-top-left.svg
+var _SquareCornerTopLeft string
+func SquareCornerTopLeft(params ...icons.Params) string {
+	return icons.ApplyParams(_SquareCornerTopLeft, params...)
+}
+
+//go:embed square-corner-top-right.svg
+var _SquareCornerTopRight string
+func SquareCornerTopRight(params ...icons.Params) string {
+	return icons.ApplyParams(_SquareCornerTopRight, params...)
+}
+
 //go:embed square-dashed.svg
 var _SquareDashed string
 func SquareDashed(params ...icons.Params) string {
@@ -29694,6 +29988,12 @@ func SumOff(params ...icons.Params) string {
 var _Sun string
 func Sun(params ...icons.Params) string {
 	return icons.ApplyParams(_Sun, params...)
+}
+
+//go:embed sun-arrow-up.svg
+var _SunArrowUp string
+func SunArrowUp(params ...icons.Params) string {
+	return icons.ApplyParams(_SunArrowUp, params...)
 }
 
 //go:embed sun-electricity.svg
@@ -31334,6 +31634,12 @@ func Triangles(params ...icons.Params) string {
 	return icons.ApplyParams(_Triangles, params...)
 }
 
+//go:embed triangular-distribution.svg
+var _TriangularDistribution string
+func TriangularDistribution(params ...icons.Params) string {
+	return icons.ApplyParams(_TriangularDistribution, params...)
+}
+
 //go:embed trident.svg
 var _Trident string
 func Trident(params ...icons.Params) string {
@@ -31508,6 +31814,12 @@ func Unicycle(params ...icons.Params) string {
 	return icons.ApplyParams(_Unicycle, params...)
 }
 
+//go:embed uniform-distribution.svg
+var _UniformDistribution string
+func UniformDistribution(params ...icons.Params) string {
+	return icons.ApplyParams(_UniformDistribution, params...)
+}
+
 //go:embed universe.svg
 var _Universe string
 func Universe(params ...icons.Params) string {
@@ -31524,6 +31836,12 @@ func Unlink(params ...icons.Params) string {
 var _Upload string
 func Upload(params ...icons.Params) string {
 	return icons.ApplyParams(_Upload, params...)
+}
+
+//go:embed uranus.svg
+var _Uranus string
+func Uranus(params ...icons.Params) string {
+	return icons.ApplyParams(_Uranus, params...)
 }
 
 //go:embed urgent.svg
@@ -32022,6 +32340,12 @@ func VersionsOff(params ...icons.Params) string {
 var _Video string
 func Video(params ...icons.Params) string {
 	return icons.ApplyParams(_Video, params...)
+}
+
+//go:embed video-conference.svg
+var _VideoConference string
+func VideoConference(params ...icons.Params) string {
+	return icons.ApplyParams(_VideoConference, params...)
 }
 
 //go:embed video-minus.svg

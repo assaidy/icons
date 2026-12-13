@@ -1,107 +1,69 @@
 ── Checking 3 libraries ──
-[2026-12-06T05:08:36+0000] Downloading lucide-icons/lucide 1.88.0
-  lucide: 1.83.0 → 1.88.0
-    old: 2658 icons, new: 2708 icons
-      removed (14):
-        - accessibility.svg
-        - bat-ball.svg
-        - bike.svg
-        - ice-hockey.svg
-        - link-2-off.svg
-        - link-2.svg
-        - navigation-2-off.svg
-        - navigation-2.svg
-        - person-standing.svg
-        - soccer-ball.svg
-        - square-split-horizontal.svg
-        - square-split-vertical.svg
-        - unlink-2.svg
-        - unlink.svg
-      added (64):
-        + app-window-mac-x.svg
-        + app-window-x.svg
-        + bug-restart.svg
-        + bug-stop.svg
-        + bug-x.svg
-        + calendar-rss.svg
-        + camcorder-off.svg
-        + camcorder.svg
-        + circle-list.svg
-        + display-port.svg
-        + elk.svg
-        + football.svg
-        + grid-lines-horizontal.svg
-        + grid-lines-vertical.svg
-        + hands-folded.svg
-        + hono.svg
-        + house-plus-center.svg
-        + image-exclamation-point.svg
-        + link-broken.svg
-        + link-horizontal-broken.svg
-        + link-horizontal-off.svg
-        + link-horizontal.svg
-        + link-interlocked.svg
-        + link-off.svg
-        + lucide-hono.svg
-        + navigation-vertical-off.svg
-        + navigation-vertical.svg
-        + person-arms-spread.svg
-        + person-cycling.svg
-        + person-ellipse.svg
-        + person-height.svg
-        + person-running.svg
-        + person-sitting.svg
-        + person-swimming.svg
-        + person-walking-cane.svg
-        + person-walking-stick.svg
-        + person-walking.svg
-        + person-wheelchair-mobility.svg
-        + person-wheelchair.svg
-        + person.svg
-        + persons-holding-hands.svg
-        + power-outlet-type-a.svg
-        + power-outlet-type-b.svg
-        + power-outlet-type-c.svg
-        + power-outlet-type-d.svg
-        + power-outlet-type-e.svg
-        + power-outlet-type-f.svg
-        + power-outlet-type-g.svg
-        + power-outlet-type-h.svg
-        + power-outlet-type-i.svg
-        + power-outlet-type-j.svg
-        + power-outlet-type-k.svg
-        + power-outlet-type-l.svg
-        + power-outlet-type-m.svg
-        + power-outlet-type-n.svg
-        + power-outlet-type-o.svg
-        + rectangle-vertical-arrow-down.svg
-        + search-sparkles.svg
-        + square-list.svg
-        + table-tennis.svg
-        + user-nurse.svg
-        + user-round-nurse.svg
-        + user-round-stethoscope.svg
-        + user-stethoscope.svg
+[2026-12-13T11:02:13+0000] Downloading lucide-icons/lucide 1.91.0
+  lucide: 1.88.0 → 1.91.0
+    old: 2708 icons, new: 2711 icons
+      added (3):
+        + big-wave.svg
+        + house-crack-ground.svg
+        + volcano.svg
 material-icons: no changes (0.14.15)
-[2026-12-06T05:08:42+0000] Downloading tabler/tabler-icons v3.55.0
-  tabler-icons: v3.53.0 → v3.55.0
-    old: 5509 icons, new: 5525 icons
-      added (16):
-        + brain-ai.svg
-        + brain-circuit.svg
-        + chart-gantt.svg
-        + columns-balanced.svg
-        + columns-unbalanced.svg
-        + drawbar-trailer.svg
-        + folder-arrow-right.svg
-        + photo-compare.svg
-        + semi-trailer.svg
-        + snowflake-sun.svg
-        + sort-ascending-off.svg
-        + sort-descending-off.svg
-        + sort-off.svg
-        + text-height.svg
-        + text-width.svg
-        + utility-trailer.svg
+[2026-12-13T11:02:19+0000] Downloading tabler/tabler-icons v3.58.0
+  tabler-icons: v3.55.0 → v3.58.0
+    old: 5525 icons, new: 5579 icons
+      added (54):
+        + border-all-open-bottom.svg
+        + border-all-open-left.svg
+        + border-all-open-right.svg
+        + border-all-open-top.svg
+        + border-all-split-horizontal.svg
+        + border-all-split-vertical.svg
+        + box-shapes.svg
+        + braces-if.svg
+        + brand-anthropic.svg
+        + brand-arch-linux.svg
+        + brand-bash.svg
+        + brand-claude.svg
+        + brand-cohere.svg
+        + brand-deepseek.svg
+        + brand-fedora.svg
+        + brand-google-gemini.svg
+        + brand-grok.svg
+        + brand-hugging-face.svg
+        + brand-kali-linux.svg
+        + brand-linux-mint.svg
+        + brand-linux.svg
+        + brand-midjourney.svg
+        + brand-nginx.svg
+        + brand-qwen.svg
+        + brand-stability-ai.svg
+        + building-garage.svg
+        + circles-dots.svg
+        + circuit-resistor-iec.svg
+        + conjunction.svg
+        + faucet.svg
+        + gaussian-distribution.svg
+        + gift-open.svg
+        + jupiter.svg
+        + lunar-node.svg
+        + mercury.svg
+        + neptune.svg
+        + number-100-dots.svg
+        + opposition.svg
+        + pin-off.svg
+        + pluto.svg
+        + robot-user.svg
+        + rotate-key.svg
+        + route-text.svg
+        + saturn.svg
+        + self-hosting.svg
+        + square-corner-bottom-left.svg
+        + square-corner-bottom-right.svg
+        + square-corner-top-left.svg
+        + square-corner-top-right.svg
+        + sun-arrow-up.svg
+        + triangular-distribution.svg
+        + uniform-distribution.svg
+        + uranus.svg
+        + video-conference.svg
 
 ✓ Updates applied — run 'go run gen/main.go' to regenerate Go code

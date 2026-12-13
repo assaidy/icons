@@ -1358,6 +1358,12 @@ func BicepsFlexed(params ...icons.Params) string {
 	return icons.ApplyParams(_BicepsFlexed, params...)
 }
 
+//go:embed big-wave.svg
+var _BigWave string
+func BigWave(params ...icons.Params) string {
+	return icons.ApplyParams(_BigWave, params...)
+}
+
 //go:embed binary.svg
 var _Binary string
 func Binary(params ...icons.Params) string {
@@ -7362,6 +7368,12 @@ func HouseArrowRight(params ...icons.Params) string {
 var _HouseCog string
 func HouseCog(params ...icons.Params) string {
 	return icons.ApplyParams(_HouseCog, params...)
+}
+
+//go:embed house-crack-ground.svg
+var _HouseCrackGround string
+func HouseCrackGround(params ...icons.Params) string {
+	return icons.ApplyParams(_HouseCrackGround, params...)
 }
 
 //go:embed house-heart.svg
@@ -15654,6 +15666,12 @@ func VisuallyCenteredSymmetricalDont(params ...icons.Params) string {
 var _Voicemail string
 func Voicemail(params ...icons.Params) string {
 	return icons.ApplyParams(_Voicemail, params...)
+}
+
+//go:embed volcano.svg
+var _Volcano string
+func Volcano(params ...icons.Params) string {
+	return icons.ApplyParams(_Volcano, params...)
 }
 
 //go:embed volleyball.svg
